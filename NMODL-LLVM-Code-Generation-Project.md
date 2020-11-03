@@ -34,7 +34,7 @@ To get an idea of how NEURON simulator is used, here are some video tutorials. D
 - [ ] [NEURON scripting introduction](https://www.youtube.com/watch?v=apmkSsIcGJ8&feature=youtu.be)
 - [ ] [Using Neuron + Python for parallel simulation](https://www.youtube.com/watch?v=D31P1JnnHuA)
 
-Here is [another (old) NEURON tutorial](http://web.mit.edu/neuron_v7.4/nrntuthtml/index.html) by Andrew Gillies and David Sterratt. This is quite old with HOC scripting interface but introduces some of the concepts step-by-step. It's sufficient to skim through first two parts. If you want to try example snippets, make sure to install NEURON via pip as:
+Here is [another (old) NEURON tutorial](http://web.mit.edu/neuron_v7.4/nrntuthtml/index.html) by Andrew Gillies and David Sterratt. This is quite old with the HOC scripting interface but introduces some of the concepts step-by-step. It's sufficient to skim through the first two parts. If you want to try example snippets, make sure to install NEURON via pip as:
 
 ```
 pip3 install neuron #on linux and os x
@@ -45,7 +45,7 @@ pip3 install neuron #on linux and os x
 
 ## Introduction to NMODL (TODO/WIP)
 
-This is where we start with main relevant part for the project. I will update this section with better resources. To get some background, we can start with:
+This is where we start with the main relevant part of the project. We will update this section with better resources. To get some background, we can start with:
 
 - [ ] [Part D](http://web.mit.edu/neuron_v7.4/nrntuthtml/tutorial/tutD.html) (corresponding [presentation](http://www.cs.otago.ac.nz/cosc422/Lectures/422_L11_tutD2_CaT.pdf))
 
