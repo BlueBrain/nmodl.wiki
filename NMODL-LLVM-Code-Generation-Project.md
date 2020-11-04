@@ -4,9 +4,9 @@ This page summarises various resources to get started with the NEURON, CoreNEURO
 Before diving into the computational aspects of neurons, we could look at the following introductory videos. _Go through as much as you like and skip as much as you want_!
 
 #### High Level!
-- [ ] [The Nervous System, Part 1: Crash Course A&P](https://www.youtube.com/watch?v=qPix_X-9t7E&feature=emb_title)
-- [ ] [The Nervous System, Part 2 - Action! Potential!](https://www.youtube.com/watch?v=OZG8M_ldA1M)
-- [ ] [The Nervous System, Part 3 - Synapses!:](https://www.youtube.com/watch?v=VitFvNvRIIY)
+- [x] [The Nervous System, Part 1: Crash Course A&P](https://www.youtube.com/watch?v=qPix_X-9t7E&feature=emb_title)
+- [x] [The Nervous System, Part 2 - Action! Potential!](https://www.youtube.com/watch?v=OZG8M_ldA1M)
+- [x] [The Nervous System, Part 3 - Synapses!:](https://www.youtube.com/watch?v=VitFvNvRIIY)
 
 #### Bit More Serious!
 Some more detailed lectures from  [Neuronal Dynamics - Computational Neuroscience course](https://lcnwww.epfl.ch/gerstner/NeuronalDynamics-MOOCall.html). Don't need to get into all details but first 2-3 weeks give basic understanding:
