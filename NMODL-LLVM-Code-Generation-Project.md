@@ -12,8 +12,8 @@ Before diving into the computational aspects of neurons, we could look at the fo
 Some more detailed lectures from  [Neuronal Dynamics - Computational Neuroscience course](https://lcnwww.epfl.ch/gerstner/NeuronalDynamics-MOOCall.html). Don't need to get into all details but first 2-3 weeks give basic understanding:
 
 #### A first simple neuron model 
-- [ ] Part 1 - [Neurons and Synapses : Overview (10 min)](http://www.youtube.com/watch?v=uE9_1b4gE3A)
-- [ ] Part 2 - [The Passive Membrane (21 min)](http://www.youtube.com/watch?v=l3hvrx33lZc)
+- [x] Part 1 - [Neurons and Synapses : Overview (10 min)](http://www.youtube.com/watch?v=uE9_1b4gE3A)
+- [x] Part 2 - [The Passive Membrane (21 min)](http://www.youtube.com/watch?v=l3hvrx33lZc)
 
 #### The Hodgkin-Huxley model and detailed ion-current based neuron models
 - [ ] Part 1 - [Biophysics of neurons (5 min)](http://www.youtube.com/watch?v=IpKthrlfGjQ)
