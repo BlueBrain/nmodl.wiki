@@ -38,12 +38,12 @@ pip3 install neuron #on linux and os x
 - [ ] [Part B](http://web.mit.edu/neuron_v7.4/nrntuthtml/tutorial/tutB.html)
 
 #### Documentation
-- [ ] [Neuron documentation page](https://www.neuron.yale.edu/neuron/static/py_doc/index.html)
-- [ ] [Neuron documentation related to NMODL](https://www.neuron.yale.edu/neuron/static/py_doc/modelspec/programmatic/mechanisms/nmodl.html)
+- [Neuron documentation page](https://www.neuron.yale.edu/neuron/static/py_doc/index.html)
+- [Neuron documentation related to NMODL](https://www.neuron.yale.edu/neuron/static/py_doc/modelspec/programmatic/mechanisms/nmodl.html)
 
 ## Introduction to NMODL (TODO/WIP)
 
 This is where we start with the main relevant part of the project. We will update this section with better resources. To get some background, we can start with:
 
 - [ ] [Part D](http://web.mit.edu/neuron_v7.4/nrntuthtml/tutorial/tutD.html) (corresponding [presentation](http://www.cs.otago.ac.nz/cosc422/Lectures/422_L11_tutD2_CaT.pdf)). Just read through it for now.
-- [ ] [Neuron & NMODL paper](https://www.neuron.yale.edu/neuron/static/papers/nc2000/nmodl400.pdf) (useful for more detailed information on NMODL constructs)
+- [ ] [Neuron & NMODL paper](https://www.neuron.yale.edu/neuron/static/papers/nc2000/nmodl400.pdf) (useful only for obtaining more detailed information on NMODL constructs if needed)
