@@ -41,9 +41,15 @@ pip3 install neuron #on linux and os x
 - [Neuron documentation page](https://www.neuron.yale.edu/neuron/static/py_doc/index.html)
 - [Neuron documentation related to NMODL](https://www.neuron.yale.edu/neuron/static/py_doc/modelspec/programmatic/mechanisms/nmodl.html)
 
+## Building LLVM based compiler from scratch : Flex, Bison, AST and LLVM IR
+
+Below from Loren Segal is simplest and complete tutorial I have seen that put together flex, bison, AST and LLVM code generation. It's based on ancient LLVM version but gives fairly good idea of what it requires to integrate LLVM. I "think" we will use similar approach in NMODL toolchain.
+- [ ] [Writing Your Own Toy Compiler Using Flex, Bison and LLVM](https://gnuu.org/2009/09/18/writing-your-own-toy-compiler/)
+
 ## Introduction to NMODL (TODO/WIP)
 
 This is where we start with the main relevant part of the project. We will update this section with better resources. To get some background, we can start with:
 
 - [ ] [Part D](http://web.mit.edu/neuron_v7.4/nrntuthtml/tutorial/tutD.html) (corresponding [presentation](http://www.cs.otago.ac.nz/cosc422/Lectures/422_L11_tutD2_CaT.pdf)). Just read through it for now.
 - [ ] [Neuron & NMODL paper](https://www.neuron.yale.edu/neuron/static/papers/nc2000/nmodl400.pdf) (useful only for obtaining more detailed information on NMODL constructs if needed)
+
