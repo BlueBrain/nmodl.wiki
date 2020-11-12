@@ -16,9 +16,9 @@ Some more detailed lectures from  [Neuronal Dynamics - Computational Neuroscienc
 - [x] Part 2 - [The Passive Membrane (21 min)](http://www.youtube.com/watch?v=l3hvrx33lZc)
 
 #### The Hodgkin-Huxley model and detailed ion-current based neuron models
-- [ ] Part 1 - [Biophysics of neurons (5 min)](http://www.youtube.com/watch?v=IpKthrlfGjQ)
-- [ ] Part 2 - [Reversal potential and Nernst equation (11 min)](http://www.youtube.com/watch?v=H0LMf2caFRM)
-- [ ] Part 3 - [Hodgkin-Huxley Model (23 min)](http://www.youtube.com/watch?v=lCa-yAW5kyw)
+- [x] Part 1 - [Biophysics of neurons (5 min)](http://www.youtube.com/watch?v=IpKthrlfGjQ)
+- [x] Part 2 - [Reversal potential and Nernst equation (11 min)](http://www.youtube.com/watch?v=H0LMf2caFRM)
+- [x] Part 3 - [Hodgkin-Huxley Model (23 min)](http://www.youtube.com/watch?v=lCa-yAW5kyw)
 
 This should give you sufficient vocabulary to get started!
 
