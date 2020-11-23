@@ -26,7 +26,7 @@ This should give you sufficient vocabulary to get started!
 
 To get an idea of how NEURON simulator is used, here are some video tutorials. Don't need to have thorough understanding of everything but to just get high level picture of NEURON simulator:
 - [x] [NEURON scripting introduction](https://www.youtube.com/watch?v=apmkSsIcGJ8&feature=youtu.be)
-- [ ] [Using Neuron + Python for parallel simulation](https://www.youtube.com/watch?v=D31P1JnnHuA) (first 30 mins)
+- [x] [Using Neuron + Python for parallel simulation](https://www.youtube.com/watch?v=D31P1JnnHuA) (first 30 mins)
 
 Here is [another (old) NEURON tutorial](http://web.mit.edu/neuron_v7.4/nrntuthtml/index.html) by Andrew Gillies and David Sterratt. This is quite old with the HOC scripting interface but introduces some of the concepts step-by-step. It's sufficient to skim through the first two parts. If case you want to try example snippets (**not necessary to do so**), make sure to install NEURON via pip as:
 
