@@ -46,6 +46,12 @@ pip3 install neuron #on linux and os x
 Below from Loren Segal is simplest and complete tutorial I have seen that put together flex, bison, AST and LLVM code generation. It's based on ancient LLVM version but gives fairly good idea of what it requires to integrate LLVM. I "think" we will use similar approach in NMODL toolchain.
 - [ ] [Writing Your Own Toy Compiler Using Flex, Bison and LLVM](https://gnuu.org/2009/09/18/writing-your-own-toy-compiler/)
 
+## Language Frontend with LLVM Tutorial 
+
+Classic tutorial for any LLVM related work:
+
+- [ ] [My First Language Frontend with LLVM Tutorial](https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html)
+
 ## Introduction to NMODL (TODO/WIP)
 
 This is where we start with the main relevant part of the project. We will update this section with better resources. To get some background, we can start with:
