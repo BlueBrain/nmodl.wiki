@@ -34,7 +34,7 @@ Here is [another (old) NEURON tutorial](http://web.mit.edu/neuron_v7.4/nrntuthtm
 pip3 install neuron #on linux and os x
 ```
 
-- [ ] [Part A](http://web.mit.edu/neuron_v7.4/nrntuthtml/tutorial/tutA.html)
+- [x] [Part A](http://web.mit.edu/neuron_v7.4/nrntuthtml/tutorial/tutA.html)
 - [ ] [Part B](http://web.mit.edu/neuron_v7.4/nrntuthtml/tutorial/tutB.html)
 
 #### Documentation
@@ -44,7 +44,7 @@ pip3 install neuron #on linux and os x
 ## Building LLVM based compiler from scratch : Flex, Bison, AST and LLVM IR
 
 Below from Loren Segal is simplest and complete tutorial I have seen that put together flex, bison, AST and LLVM code generation. It's based on ancient LLVM version but gives fairly good idea of what it requires to integrate LLVM. I "think" we will use similar approach in NMODL toolchain.
-- [ ] [Writing Your Own Toy Compiler Using Flex, Bison and LLVM](https://gnuu.org/2009/09/18/writing-your-own-toy-compiler/)
+- [x] [Writing Your Own Toy Compiler Using Flex, Bison and LLVM](https://gnuu.org/2009/09/18/writing-your-own-toy-compiler/)
 
 ## Language Frontend with LLVM Tutorial 
 
