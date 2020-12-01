@@ -35,7 +35,7 @@ pip3 install neuron #on linux and os x
 ```
 
 - [x] [Part A](http://web.mit.edu/neuron_v7.4/nrntuthtml/tutorial/tutA.html)
-- [ ] [Part B](http://web.mit.edu/neuron_v7.4/nrntuthtml/tutorial/tutB.html)
+- [x] [Part B](http://web.mit.edu/neuron_v7.4/nrntuthtml/tutorial/tutB.html)
 
 #### Documentation
 - [Neuron documentation page](https://www.neuron.yale.edu/neuron/static/py_doc/index.html)
