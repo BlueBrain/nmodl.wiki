@@ -50,12 +50,12 @@ Below from Loren Segal is simplest and complete tutorial I have seen that put to
 
 Classic tutorial for any LLVM related work:
 
-- [ ] [My First Language Frontend with LLVM Tutorial](https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html)
+- [x] [My First Language Frontend with LLVM Tutorial](https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html)
 
 ## Introduction to NMODL (TODO/WIP)
 
 This is where we start with the main relevant part of the project. We will update this section with better resources. To get some background, we can start with:
 
-- [ ] [Part D](http://web.mit.edu/neuron_v7.4/nrntuthtml/tutorial/tutD.html) (corresponding [presentation](http://www.cs.otago.ac.nz/cosc422/Lectures/422_L11_tutD2_CaT.pdf)). Just read through it for now.
-- [ ] [Neuron & NMODL paper](https://www.neuron.yale.edu/neuron/static/papers/nc2000/nmodl400.pdf) (useful only for obtaining more detailed information on NMODL constructs if needed)
+- [x] [Part D](http://web.mit.edu/neuron_v7.4/nrntuthtml/tutorial/tutD.html) (corresponding [presentation](http://www.cs.otago.ac.nz/cosc422/Lectures/422_L11_tutD2_CaT.pdf)). Just read through it for now.
+- [x] [Neuron & NMODL paper](https://www.neuron.yale.edu/neuron/static/papers/nc2000/nmodl400.pdf) (useful only for obtaining more detailed information on NMODL constructs if needed)
 
