@@ -59,3 +59,13 @@ This is where we start with the main relevant part of the project. We will updat
 - [x] [Part D](http://web.mit.edu/neuron_v7.4/nrntuthtml/tutorial/tutD.html) (corresponding [presentation](http://www.cs.otago.ac.nz/cosc422/Lectures/422_L11_tutD2_CaT.pdf)). Just read through it for now.
 - [x] [Neuron & NMODL paper](https://www.neuron.yale.edu/neuron/static/papers/nc2000/nmodl400.pdf) (useful only for obtaining more detailed information on NMODL constructs if needed)
 
+## References for LLVM code generation
+ 
+Here are some GitHub projects that could be useful (to search some implementation aspects) 
+- Taichi programming language : https://github.com/taichi-dev/taichi/blob/master/taichi/codegen/codegen_llvm.cpp
+- Halide programming language : https://github.com/halide/Halide/blob/master/src/CodeGen_LLVM.cpp
+- Clay : programming language designed for Generic Programming : https://github.com/jckarter/clay/blob/db0bd2702ab0b6e48965cd85f8859bbd5f60e48e/compiler/codegen_op.cpp
+- Wrapper over LLVM for generating : https://github.com/pdziepak/codegen
+- COAT: COdegen Abstract Types : https://github.com/tetzank/coat/tree/master/include/coat/llvmjit
+- symengine : https://github.com/symengine/symengine/blob/9fc2716cab4a6d2d89a3f9d765a04ef1594c6bcf/symengine/llvm_double.cpp
+
