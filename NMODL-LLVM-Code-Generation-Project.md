@@ -61,7 +61,8 @@ This is where we start with the main relevant part of the project. We will updat
 
 ## References for LLVM code generation
 
-* Mapping High Level Constructs to LLVM IR [Documentation ](https://buildmedia.readthedocs.org/media/pdf/mapping-high-level-constructs-to-llvm-ir/latest/mapping-high-level-constructs-to-llvm-ir.pdf) 
+* Mapping High Level Constructs to LLVM IR : Sufficient Details [Page](https://mapping-high-level-constructs-to-llvm-ir.readthedocs.io/en/latest/README.html) 
+* Compiling to LLVM IR : Good Summary [Page](https://www.usna.edu/Users/cs/wcbrown/courses/F19SI413/lab/l13/lab.html)
  
 Here are some GitHub projects that could be useful (to search some implementation aspects) 
 - Taichi programming language : https://github.com/taichi-dev/taichi/blob/master/taichi/codegen/codegen_llvm.cpp
