@@ -60,6 +60,8 @@ This is where we start with the main relevant part of the project. We will updat
 - [x] [Neuron & NMODL paper](https://www.neuron.yale.edu/neuron/static/papers/nc2000/nmodl400.pdf) (useful only for obtaining more detailed information on NMODL constructs if needed)
 
 ## References for LLVM code generation
+
+* Mapping High Level Constructs to LLVM IR [Documentation ](https://buildmedia.readthedocs.org/media/pdf/mapping-high-level-constructs-to-llvm-ir/latest/mapping-high-level-constructs-to-llvm-ir.pdf) 
  
 Here are some GitHub projects that could be useful (to search some implementation aspects) 
 - Taichi programming language : https://github.com/taichi-dev/taichi/blob/master/taichi/codegen/codegen_llvm.cpp
