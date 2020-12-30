@@ -64,7 +64,9 @@ This is where we start with the main relevant part of the project. We will updat
 * Mapping High Level Constructs to LLVM IR : Sufficient Details [Page](https://mapping-high-level-constructs-to-llvm-ir.readthedocs.io/en/latest/README.html) 
 * Compiling to LLVM IR : Good Summary [Page](https://www.usna.edu/Users/cs/wcbrown/courses/F19SI413/lab/l13/lab.html)
 * Explicit vectorisation pass at LLVM IR [page](https://www.cs.cornell.edu/courses/cs6120/2019fa/blog/llvm-autovec/)
- 
+
+## GitHub Projects
+
 Here are some GitHub projects that could be useful (to search some implementation aspects) 
 - Taichi programming language : https://github.com/taichi-dev/taichi/blob/master/taichi/codegen/codegen_llvm.cpp
 - Halide programming language : https://github.com/halide/Halide/blob/master/src/CodeGen_LLVM.cpp
@@ -73,3 +75,8 @@ Here are some GitHub projects that could be useful (to search some implementatio
 - COAT: COdegen Abstract Types : https://github.com/tetzank/coat/tree/master/include/coat/llvmjit
 - symengine : https://github.com/symengine/symengine/blob/9fc2716cab4a6d2d89a3f9d765a04ef1594c6bcf/symengine/llvm_double.cpp
 
+
+## Generating Efficient Code
+
+* https://llvm.org/docs/Frontend/PerformanceTips.html
+* https://software.intel.com/content/www/us/en/develop/articles/optimizing-llvm-code-generation-for-data-analytics.html
