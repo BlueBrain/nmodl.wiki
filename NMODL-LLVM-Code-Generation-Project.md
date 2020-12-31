@@ -85,3 +85,9 @@ Here are some GitHub projects that could be useful (to search some implementatio
 ## Vectorisation related papers
 
 * https://arxiv.org/pdf/1811.00632.pdf
+
+
+## How To
+
+* How Clang Compiles a Function : https://blog.regehr.org/archives/1605 
+* How LLVM Optimizes a Function : https://blog.regehr.org/archives/1603 
