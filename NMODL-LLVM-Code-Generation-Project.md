@@ -80,3 +80,8 @@ Here are some GitHub projects that could be useful (to search some implementatio
 
 * https://llvm.org/docs/Frontend/PerformanceTips.html
 * https://software.intel.com/content/www/us/en/develop/articles/optimizing-llvm-code-generation-for-data-analytics.html
+
+
+## Vectorisation related papers
+
+* https://arxiv.org/pdf/1811.00632.pdf
