@@ -91,6 +91,7 @@ Here are some GitHub projects that could be useful (to search some implementatio
 
 * How Clang Compiles a Function : https://blog.regehr.org/archives/1605 
 * How LLVM Optimizes a Function : https://blog.regehr.org/archives/1603 
+* How LLVM vectoriser work : https://llvm.org/devmtg/2012-04-12/Slides/Hal_Finkel.pdf
 
 ## SIMD scatter add
 
