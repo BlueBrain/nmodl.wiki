@@ -64,6 +64,7 @@ This is where we start with the main relevant part of the project. We will updat
 * Mapping High Level Constructs to LLVM IR : Sufficient Details [Page](https://mapping-high-level-constructs-to-llvm-ir.readthedocs.io/en/latest/README.html) 
 * Compiling to LLVM IR : Good Summary [Page](https://www.usna.edu/Users/cs/wcbrown/courses/F19SI413/lab/l13/lab.html)
 * Explicit vectorisation pass at LLVM IR [page](https://www.cs.cornell.edu/courses/cs6120/2019fa/blog/llvm-autovec/)
+* Intro to LLVM IR : https://m.youtube.com/watch?v=m8G_S5LwlTo
 
 ## GitHub Projects
 
