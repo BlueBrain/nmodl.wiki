@@ -91,3 +91,8 @@ Here are some GitHub projects that could be useful (to search some implementatio
 
 * How Clang Compiles a Function : https://blog.regehr.org/archives/1605 
 * How LLVM Optimizes a Function : https://blog.regehr.org/archives/1603 
+
+## SIMD scatter add
+
+* https://stackoverflow.com/questions/49293203/simd-instruction-for-updating-value-at-address-present-in-array
+* https://stackoverflow.com/questions/46012574/per-element-atomicity-of-vector-load-store-and-gather-scatter
