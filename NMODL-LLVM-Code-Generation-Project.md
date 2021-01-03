@@ -86,7 +86,7 @@ Here are some GitHub projects that could be useful (to search some implementatio
 ## Vectorisation related papers
 
 * https://arxiv.org/pdf/1811.00632.pdf
-
+* Halide DSL and vectorisation approach, see section 4.5: http://people.csail.mit.edu/jrk/halide-pldi13.pdf 
 
 ## How To
 
