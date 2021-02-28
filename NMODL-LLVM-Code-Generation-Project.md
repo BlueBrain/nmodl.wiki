@@ -99,3 +99,31 @@ Here are some GitHub projects that could be useful (to search some implementatio
 * https://stackoverflow.com/questions/49293203/simd-instruction-for-updating-value-at-address-present-in-array
 * https://stackoverflow.com/questions/46012574/per-element-atomicity-of-vector-load-store-and-gather-scatter
 * https://llvm.org/devmtg/2013-11/slides/Demikhovsky-Poster.pdf
+
+## NMODL to LLVM IR 
+
+NMODL kernels are of the form:
+
+```
+VOID nrn_state_hh(){
+    INTEGER id
+    for(id = 0; id<node_count; id = id+1) {
+        INTEGER node_id, ena_id, ek_id
+        DOUBLE v
+        node_id = node_index[id]
+        ena_id = ion_ena_index[id]
+        ek_id = ion_ek_index[id]
+        v = voltage[node_id]
+        ena[id] = ion_ena[ena_id]
+        ek[id] = ion_ek[ek_id]
+        m[id] = m[id]+(1.0-exp(dt*((((-1.0)))/mtau[id])))*(-(((minf[id]))/mtau[id])/((((-1.0)))/mtau[id])-m[id])
+        h[id] = h[id]+(1.0-exp(dt*((((-1.0)))/htau[id])))*(-(((hinf[id]))/htau[id])/((((-1.0)))/htau[id])-h[id])
+        n[id] = n[id]+(1.0-exp(dt*((((-1.0)))/ntau[id])))*(-(((ninf[id]))/ntau[id])/((((-1.0)))/ntau[id])-n[id])
+    }
+}
+```
+
+Questions:
+
+* How this should be transformed to LLVM IR? esp. vector form?
+* Instead of creating serial code then vectorising, we can use vector types directly?
