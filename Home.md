@@ -1,6 +1,6 @@
 # FAQ
 
-## Debug parser
+## Debug parser for mod files
 
 Add `add_definitions("-DYYDEBUG=1")` in root CMakeLists.txt.
 
